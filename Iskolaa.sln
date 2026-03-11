@@ -5,6 +5,10 @@ VisualStudioVersion = 17.14.36811.4 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Iskolaa", "Iskolaa.csproj", "{87574EF3-6C45-4AB9-921A-969F89A373D7}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IskolaaTests", "..\IskolaaTests\IskolaaTests.csproj", "{17ACBCC8-AEF9-4C90-9468-3FAA0B495C72}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IskolaWPF1", "..\IskolaWPF1\IskolaWPF1.csproj", "{847F8D23-C5AB-4BA8-B1CE-3D1394D82CB8}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +19,14 @@ Global
 		{87574EF3-6C45-4AB9-921A-969F89A373D7}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{87574EF3-6C45-4AB9-921A-969F89A373D7}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{87574EF3-6C45-4AB9-921A-969F89A373D7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{17ACBCC8-AEF9-4C90-9468-3FAA0B495C72}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{17ACBCC8-AEF9-4C90-9468-3FAA0B495C72}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{17ACBCC8-AEF9-4C90-9468-3FAA0B495C72}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{17ACBCC8-AEF9-4C90-9468-3FAA0B495C72}.Release|Any CPU.Build.0 = Release|Any CPU
+		{847F8D23-C5AB-4BA8-B1CE-3D1394D82CB8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{847F8D23-C5AB-4BA8-B1CE-3D1394D82CB8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{847F8D23-C5AB-4BA8-B1CE-3D1394D82CB8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{847F8D23-C5AB-4BA8-B1CE-3D1394D82CB8}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

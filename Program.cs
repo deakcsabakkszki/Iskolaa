@@ -28,6 +28,14 @@ namespace Iskolaa
 
             Console.WriteLine(lista[0].azonosito());
             Console.WriteLine(lista[lista.Count-1].azonosito());
+
+            string nevEsAzonosito = "";
+            foreach (Tanulok item in lista)
+            {
+                nevEsAzonosito += $"{item.nev}: {item.azonosito()}\n";
+
+            }
+            File.WriteAllText("azonositok.txt", nevEsAzonosito);
         }
     }
 }

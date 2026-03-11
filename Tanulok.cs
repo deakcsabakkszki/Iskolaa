@@ -31,6 +31,11 @@ namespace Iskolaa
 
             return (ev_azon + osztaly_azon + vezetekNev + keresztNev).ToLower();
         }
+
+        public override string ToString()
+        {
+            return $"{this.ev};{this.osztaly};{this.nev}";
+        }
     }
 
 }
